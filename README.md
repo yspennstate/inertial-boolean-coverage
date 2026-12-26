@@ -6,7 +6,7 @@ Points of a homogeneous Poisson process in R^d move along straight lines with in
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `CREDITS.md`: which statements are known, adapted or new, and whose work they rest on.
 - `checks/point_law_check.py`: simulates the probability that a point of the plane is still uncovered at time t and compares it with exp(-lambda(pi r^2 + 2 r t)) from Lemma 2.1. Needs Python 3 and NumPy; runs in under a minute. Its output is in `checks/output.txt`.
 
